@@ -6,19 +6,19 @@
     <label>
       {{localize "SHADOWDARK.dialog.ItemRoll.ItemBonus"}}
     </label>
-    <input type="number" name="item-bonus" value="{{#ifNeq 0 data.item.system.attackBonus }}{{ data.item.system.attackBonus }}{{/ifNeq}}" placeholder="0">
+    <input type="number" name="item-bonus" value="{{ data.itemBonus }}" placeholder="0">
   </div>
   <div class="form-group">
     <label>
       {{localize "SHADOWDARK.dialog.ItemRoll.AbilityBonus"}}
     </label>
-    <input type="number" name="ability-bonus" value="{{ data.bonus }}" placeholder="0">
+    <input type="number" name="ability-bonus" value="{{ data.abilityBonus }}" placeholder="0">
   </div>
   <div class="form-group">
     <label>
       {{localize "SHADOWDARK.dialog.ItemRoll.TalentBonus"}}
     </label>
-    <input type="number" name="talent-bonus" value="{{ data.talents }}" placeholder="0">
+    <input type="number" name="talent-bonus" value="{{ data.talentBnous }}" placeholder="0">
   </div>
   <hr />
 
