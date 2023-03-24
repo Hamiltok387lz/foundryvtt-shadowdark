@@ -5,7 +5,8 @@
 
 export const key = "shadowdark.documents.item.talent";
 export const options = {
-	displayName: "ShadowDark: Documents: Item, Talent",
+	displayName: "Shadowdark: Documents: Item, Talent",
+	preSelected: true,
 };
 
 export default ({ describe, it, after, beforeEach, before, expect }) => {};
