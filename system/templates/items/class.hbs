@@ -10,11 +10,11 @@
 			{{localize "SHADOWDARK.sheet.item.tab.titles"}}
 		</a>
 
-		{{#if showTab.spellsKnown}}
-			<a class="navigation-tab" data-tab="tab-spellsknown">
+		{{#ifCond system.spellcasting.class "!==" "__not_spellcaster__"}}
+			<a class="navigation-tab" data-tab="tab-spells-known">
 				{{localize "SHADOWDARK.sheet.item.tab.spellsknown"}}
 			</a>
-		{{/if}}
+		{{/ifCond}}
 
 		<a class="navigation-tab" data-tab="tab-description">
 			{{localize "SHADOWDARK.sheet.item.tab.description"}}
