@@ -12,6 +12,12 @@
 			</a>
 		{{/if}}
 
+		{{#if system.light.isSource}}
+			<a class="navigation-tab" data-tab="tab-light">
+				{{localize "SHADOWDARK.sheet.item.tab.light"}}
+			</a>
+		{{/if}}
+
 		<a class="navigation-tab" data-tab="tab-description">
 			{{localize "SHADOWDARK.sheet.item.tab.description"}}
 		</a>
@@ -25,6 +31,9 @@
 		{{> items/basic/details-tab }}
 		{{#if system.magicItem}}
 			{{> items/_partials/effects-tab }}
+		{{/if}}
+		{{#if system.light.isSource}}
+			{{> items/basic/light-tab }}
 		{{/if}}
 		{{> items/_partials/description-tab }}
 		{{> items/_partials/source-tab }}
